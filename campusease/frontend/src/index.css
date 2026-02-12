@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'JetBrains Mono', monospace;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.cyber-border {
+  border: 1px solid #00d4ff;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.cyber-button {
+  background: linear-gradient(45deg, #1a1a1a, #2a2a2a);
+  border: 1px solid #00d4ff;
+  color: #00d4ff;
+  transition: all 0.3s ease;
+}
+
+.cyber-button:hover {
+  background: linear-gradient(45deg, #00d4ff, #0099cc);
+  color: #000;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+}
+
+.glass-effect {
+  background: rgba(26, 26, 26, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+.circuit-bg {
+  background-image: 
+    radial-gradient(circle at 25% 25%, #00d4ff 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, #8b5cf6 1px, transparent 1px);
+  background-size: 50px 50px;
+  opacity: 0.1;
+}
